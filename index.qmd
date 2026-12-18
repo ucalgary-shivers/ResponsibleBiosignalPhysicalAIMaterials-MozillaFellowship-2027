@@ -1,0 +1,123 @@
+---
+# Extends metadata from _quarto.yml
+subtitle: "Course Introduction"
+date: 2026-09-01
+format:
+  html:
+    theme: 
+      - cosmo
+      - custom.scss
+    toc: true
+---
+
+
+::: {#reader-controls .callout-note appearance="minimal" collapse="true" title="Reader Controls"}
+```{ojs}
+//| echo: false
+viewof fontSize = Inputs.range([12, 26], {value: 16, step: 1, label: "Text Size (px)"})
+
+viewof bgColor = Inputs.select(
+  new Map([
+    ["Default White", "#ffffff"],
+    ["Warm Sepia", "#f4ecd8"],
+    ["Soft Gray", "#f0f2f5"],
+    ["Dark Mode", "#1e1e1e"]
+  ]), 
+  {label: "Background Theme"}
+)
+
+viewof detailLevel = Inputs.radio(
+  new Map([
+    ["Summary Only", 1],
+    ["Standard", 2],
+    ["Full Deep-Dive", 3]
+  ]), 
+  {value: 2, label: "Detail Level"}
+)
+```
+:::
+
+```{ojs}
+//| echo: false
+//| output: false
+
+// 1. Reactive effect to update Text Size & Background Color
+{
+  const isDark = bgColor === "#1e1e1e";
+  const root = document.documentElement;
+  root.dataset.bsTheme = isDark ? "dark" : "light";
+  root.style.setProperty("--bs-body-bg", bgColor);
+  root.style.setProperty("--bs-body-color", isDark ? "#e0e0e0" : "#212529");
+  
+  // Apply font size to main content paragraphs and lists
+  const contentArea = document.querySelector("#quarto-document-content");
+  if (contentArea) {
+    contentArea.style.fontSize = `${fontSize}px`;
+  }
+}
+
+// 2. Reactive effect to toggle content visibility based on Detail Level
+{
+  // Hide/show level 2 (Standard) content
+  document.querySelectorAll(".detail-standard").forEach(el => {
+    el.style.display = detailLevel >= 2 ? "block" : "none";
+  });
+
+  // Hide/show level 3 (Deep-Dive) content
+  document.querySelectorAll(".detail-deep").forEach(el => {
+    el.style.display = detailLevel >= 3 ? "block" : "none";
+  });
+}
+```
+
+<style>
+#quarto-appendix.default {
+  background-color: var(--bs-body-bg);
+  color: var(--bs-body-color);
+  border-top-color: var(--bs-border-color);
+}
+
+#reader-controls select,
+#reader-controls select option {
+  background-color: var(--bs-body-bg);
+  color: var(--bs-body-color);
+}
+
+#reader-controls {
+  background-color: var(--bs-body-bg);
+  color: var(--bs-body-color);
+  position: fixed;
+  left: 1rem;
+  top: 35vh;
+  width: 17rem;
+  max-height: 70vh;
+  overflow-y: auto;
+  z-index: 1050;
+  box-shadow: 0 0.25rem 1rem #0003;
+}
+
+@media (max-width: 768px) {
+  #reader-controls {
+    left: 0.5rem;
+    right: 0.5rem;
+    top: auto;
+    bottom: 0.5rem;
+    width: auto;
+    max-height: 50vh;
+  }
+}
+</style>
+
+## Introduction
+
+This core paragraph is always visible regardless of the selected detail level. Adjust the controls above to change the page appearance and reveal more technical depth.
+
+::: {.detail-standard}
+### Standard Details (Level 2)
+This section appears when **Standard** or **Full Deep-Dive** is selected. It uses Quarto's fenced div syntax (`::: {.detail-standard}`) to wrap standard markdown elements, callouts, or code outputs.
+:::
+
+::: {.detail-deep}
+### Deep-Dive Technical Appendix (Level 3)
+This section is hidden by default and only renders when **Full Deep-Dive** is selected. 
+
