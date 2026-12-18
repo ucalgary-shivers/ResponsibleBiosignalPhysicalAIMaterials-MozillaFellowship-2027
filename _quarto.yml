@@ -1,4 +1,4 @@
-title: CPSC 599+601 Creative Computing
+title: Responsible Biosignal/Physical AI Materials for Human Self-Realization 
 author: 
   - name: Christian Frisson <br/> ![](images/portraits/ChristianFrisson.jpg){.portrait}
     affiliation: 
@@ -9,8 +9,6 @@ author:
         - name: "![](images/logos/shivers.png){.logo}" # SHIVERS Group
           url: https://ilab.ucalgary.ca/labs/shivers/  
     roles: "Assistant Professor"
-    url: https://profiles.ucalgary.ca/christian-frisson
-url: https://ucalgary-cmd.github.io/CPSC599-601-CreativeComputing
 license: "CC BY-NC-SA"
 project:
   output-dir: .
