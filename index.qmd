@@ -1,7 +1,7 @@
 ---
 # Extends metadata from _quarto.yml
-subtitle: "Course Introduction"
-date: 2026-09-01
+subtitle: "Mozilla Foundation Fellowship 2027/2028: Letter of Intent"
+date: 2026-12-17
 format:
   html:
     theme: 
@@ -9,7 +9,6 @@ format:
       - custom.scss
     toc: true
 ---
-
 
 ::: {#reader-controls .callout-note appearance="minimal" collapse="true" title="Reader Controls"}
 ```{ojs}
@@ -108,16 +107,466 @@ viewof detailLevel = Inputs.radio(
 }
 </style>
 
-## Introduction
+# SECTION 1: APPLICANT INFORMATION
 
-This core paragraph is always visible regardless of the selected detail level. Adjust the controls above to change the page appearance and reveal more technical depth.
+## First Name   
 
-::: {.detail-standard}
+Christian
+
+## Last Name   
+
+Frisson
+
+## Preferred Name  
+
+## Pronouns  
+
+Please select... 
+
+- [x] He/Him
+- [ ] She/Her
+- [ ] They/Them
+- [ ] She/They
+- [ ] He/They
+- [ ] Prefer not to say
+- [ ] My pronouns are not listed
+
+*Please enter your pronouns:*  
+
+## Email   
+
+christian.frisson@ucalgary.ca
+
+## Current Location  
+
+If you reside in more than one location, this should be the primary location you will reside in during the Fellowship period.
+
+### City
+
+Calgary
+
+### State/Province   
+
+Alberta
+
+### Country   
+
+Canada
+
+<!-- Please select... Afghanistan Albania Algeria American Samoa Andorra Angola Anguilla Antarctica Antigua and Barbuda Argentina Armenia Aruba Australia Austria Azerbaijan Bahamas Bahrain Bangladesh Barbados Belarus Belgium Belize Benin Bermuda Bhutan Bolivia, Plurinational State of Bonaire, Sint Eustatius and Saba Bosnia and Herzegovina Botswana Bouvet Island Brazil British Indian Ocean Territory Brunei Darussalam Bulgaria Burkina Faso Burundi Cambodia Cameroon Canada Cape Verde Cayman Islands Central African Republic Chad Chile China Christmas Island Cocos ( Keeling ) Islands Colombia Comoros Congo Congo, the Democratic Republic of the Cook Islands Costa Rica Côte d ' Ivoire Croatia Cuba Curaçao Cyprus Czech Republic Denmark Djibouti Dominica Dominican Republic Ecuador Egypt El Salvador Equatorial Guinea Eritrea Estonia Ethiopia Falkland Islands (Malvinas) Faroe Islands Fiji Finland France French Guiana French Polynesia French Southern Territories Gabon Gambia Georgia Germany Ghana Gibraltar Greece Greenland Grenada Guadeloupe Guam Guatemala Guernsey Guinea Guinea-Bissau Guyana Haiti Heard Island and McDonald Islands Holy See (Vatican City State) Honduras Hong Kong Hungary Iceland India Indonesia Iran, Islamic Republic of Iraq Ireland Isle of Man Israel Italy Jamaica Japan Jersey Jordan Kazakhstan Kenya Kiribati Korea, Democratic People's Republic of Korea, Republic of Kosovo Kuwait Kyrgyzstan Lao People's Democratic Republic Latvia Lebanon Lesotho Liberia Libya Liechtenstein Lithuania Luxembourg Macao Macedonia, the Former Yugoslav Republic of Madagascar Malawi Malaysia Maldives Mali Malta Marshall Islands Martinique Mauritania Mauritius Mayotte Mexico Micronesia, Federated States of Moldova, Republic of Monaco Mongolia Montenegro Montserrat Morocco Mozambique Myanmar Namibia Nauru Nepal Netherlands Netherlands Antilles New Caledonia New Zealand Nicaragua Niger Nigeria Niue Norfolk Island Northern Mariana Islands Norway Oman Pakistan Palau Palestine, State of Panama Papua New Guinea Paraguay Peru Philippines Pitcairn Poland Portugal Puerto Rico Qatar Réunion Romania Russian Federation Rwanda Saint Barthélemy Saint Helena, Ascension and Tristan da Cunha Saint Kitts and Nevis Saint Lucia Saint Martin (French part) Saint Pierre and Miquelon Saint Vincent and the Grenadines Samoa San Marino Sao Tome and Principe Saudi Arabia Senegal Serbia Seychelles Sierra Leone Singapore Sint Maarten (Dutch part) Slovakia Slovenia Solomon Islands Somalia South Africa South Georgia and the South Sandwich Islands South Sudan Spain Sri Lanka Sudan Suriname Svalbard and Jan Mayen Swaziland Sweden Switzerland Syrian Arab Republic Taiwan, Republic of China Tajikistan Tanzania, United Republic of Thailand Timor-Leste Togo Tokelau Tonga Trinidad and Tobago Tunisia Turkey Turkmenistan Turks and Caicos Islands Tuvalu Uganda Ukraine United Arab Emirates United Kingdom United States United States Minor Outlying Islands Uruguay Uzbekistan Vanuatu Venezuela, Bolivarian Republic of Viet Nam Virgin Islands, British Virgin Islands, U.S. Wallis and Futuna Western Sahara Yemen Zambia Zimbabwe -->
+
+## If you have you have permission to work in any other countries, please list them here.  
+
+France (dual citizenship), and by extent without work permit in many EU Member countries, plus Norway, Iceland, Switzerland.
+
+## Current Role  
+
+Assistant Professor
+
+## Company / Organization / Affiliation  
+
+University of Calgary
+
+<!-- 79 characters left. -->
+
+## LinkedIn Profile URL
+
+[https://www.linkedin.com/in/christianfrisson](https://www.linkedin.com/in/christianfrisson)
+
+## GitHub URL 
+
+[https://github.com/ChristianFrisson](https://github.com/ChristianFrisson)
+
+## Builder Profile 
+
+Do you have a public link that we can open: a repo, demo, dataset, deployment, paper, or recording of a performance that we can view?  
+
+- [x] Yes
+- [ ] No, there is nothing public yet
+
+If yes, please share your link here.  
+
+Feel free to share as many as you’d like.
+
+- [https://ucalgary-shivers.github.io/ResponsibleBiosignalPhysicalAIMaterials-MozillaFellowship-2027/](https://ucalgary-shivers.github.io/ResponsibleBiosignalPhysicalAIMaterials-MozillaFellowship-2027/)
+- [https://github.com/ucalgary-shivers](https://github.com/ucalgary-shivers)
+- [https://github.com/ucalgary-cmd/CPSC599-601-CreativeComputing](https://github.com/ucalgary-cmd/CPSC599-601-CreativeComputing)
+- [https://github.com/ucalgary-shivers/SofaRobotics.CI](https://github.com/ucalgary-shivers/SofaRobotics.CI)
+
+## Professional Website or Portfolio URL  
+
+[https://ilab.ucalgary.ca/labs/shivers/](https://ilab.ucalgary.ca/labs/shivers/)
+
+## Years of Relevant Professional Experience  
+
+Please select... 
+
+- [ ] 0-2 years
+- [ ] 3-5 years
+- [ ] 6-10 years
+- [ ] 11-15 years
+- [x] 16+ years
+
+## Fellowship Availability
+
+- [x] I acknowledge that the Mozilla Fellowship will run for 12 months beginning June 1 2027. By completing and submitting this application, I confirm that I am able to participate fully in the Fellowship program as detailed [in the call for proposals](https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/).
+
+## Legal Availability
+
+- [x] I acknowledge that I have read [the eligibility criteria](https://assets.mofoprod.net/network/documents/Mozilla_Foundation_Grant_Eligibility_Guidelines_tNhKrgM.pdf). I confirm that, to the best of my knowledge, I am legally able to receive fellowship and grant funding from Mozilla Foundation.
+
+# SECTION 2: FELLOWSHIP TRACK AND FOCUS
+
+To which Fellowship track are you applying?  
+
+Please select... 
+
+- [ ] Track I: Embedded Fellow (Mid-career, partnered with host organization) 
+- [x] Track II: Independent Fellow (Senior-level, independent project)
+
+<!-- ## Track I: Embedded Fellows
+
+Geographic Eligibility Track I Fellows must be located in specific locations for their host organizations. Does your current location meet this requirement?  
+
+- [ ] Yes
+- [ ] No
+
+We're seeking Embedded Fellows to collaborate on the following issue ares with Host Organizations:  
+
+- [ ] BASAibu
+- [ ] Fundación Kamanau
+- [ ] LAS Art Foundation
+- [ ] Quantum Village
+- [ ] Slum & Rural Health Initiative
+
+Please review [the Application Guide](https://assets.mofoprod.net/network/documents/PUBLIC_2027_2028_Fellowship_RFP-2.pdf) for full information on all Host Organizations.
+
+Host Organization Selection  
+
+Please select... BASAibu Fundación Kamanau LAS Art Foundation Quantum Village Slum and Rural Health Initiative
+
+Why this Host Organization?  
+
+100 words total 
+
+> ... / -->
+
+## Track II: Independent Fellows
+
+This year's issue areas include:  
+
+- Neurotech, biotech, and physical AI
+- Hard infrastructure: compute, energy, quantum. and the extremes
+- Raising p(bloom)
+- Business models for the agentic web
+- Shared security and audit infrastructure for small organizations
+- Sovereign AI, public infrastructure, and maintenance
+- Creative Advocacy
+- Wildcard
+
+You can read more about each issue area [in the Application Guide](https://assets.mofoprod.net/network/documents/PUBLIC_2027_2028_Fellowship_RFP-2.pdf).
+
+### Primary Issue Area  
+
+Please select...
+
+- [x] Neurotech, biotech and physical Al
+- [ ] Hard infrastructure: compute, energy, quantum, and the extremes
+- [ ] Raising p(bloom)
+- [ ] Business models for the agentic web
+- [ ] Shared security and audit infrastructure for small organizations
+- [ ] Sovereign Al, public infrastructure and maintenance
+- [ ] Creative advocacy
+- [ ] Wildcard
+
+If you chose "Wildcard" in the previous question, please describe the issue area you are working on.  
+
+50 words total 
+
+... /
+
+# SECTION 3: PROJECT PROPOSAL
+
+## Proposed Project Title  
+
+**10** **words total** 
+
+Responsible Biosignal/Physical AI Materials for Human Self-Realization
+
+## Project Summary
+
+Builders in the making need to re-own their future timeline, while sustaining their career prospects. Early career technologists are under threat as AI and robotics increasingly impact, at an unprecedented pace compared to past technological revolutions, not only knowledge workers today, but also professionals in the trades and care-giving sectors who are in the line of mire. As we already operate as cyborgs with AI, how long will we preserve our critical thinking, if machines tap on how - and gradually what - we think, via our brainwaves? 
+
+I propose to create open-access interactive educational materials with low-cost open-source hardware to help builders in the making understand and own technologies for physical+biosignal AI. Our toolkit will contain tools and tutorials that cover: responsible AI and computer vision designs for humane computer interaction, rigid and soft robots that humans can reuse for interaction as force feedback devices, industry-grade WebAssembly simulation tools, real-time multimodal applications (audio, vision, touch, ...brainwaves) towards accessibility. 
+
+## One-Liner
+
+Builders in the making reclaim ownership of biosignal/physical AI as they learn these technologies. 
+
+## Target Users
+
+Multidisplinary engineers and computer scientists in the making, including undergraduate students at universities, and gradually from high schools as well, plus self-taught learners. 
+
+## Traction to Date
+
+I teach classes with 20 (Creative Computing) to 100 (InfoVis) and 200 (HCI) students. The educational materials and open-source tools created throughout this Fellowship should target the same bracket range of new learners annually and locally, plus more globally, as instructors and self-taught learners build upon these materials. 
+
+## Primary Project Output(s)
+
+- [x] Technology platform or tool 
+- [ ] Dataset 
+- [ ] Policy framework and/or recommendations 
+- [ ] Community organizing tool 
+- [x] Research publication 
+- [x] Educational resource 
+- [ ] Creative or artistic work 
+- [ ] Other 
+
+## Project Stage
+
+- [x] Concept or wireframe only  
+- [ ] Working prototype  
+- [ ] Deployed with early users (less than 100 users)  
+- [ ] Deployed at scale (100+ users) 
+
+## Project Impact
+
+While we teach AI to sense our physical world and our brainwaves, how about we also learn how to flip these technologies to improve how we interact with our physical (and digital) world(s)?  
+
+## Disruption
+
+End users of gadgets created by data lord companies need to understand their real motives and underlying technologies. Mobile phones collect our behavioral, social and personal data. Reality headsets map our surroundings and limbs. Biosignal wearables may track our health benefits, but will soon reverse-engineer our attitudinal data. 
+
+## Project Milestones
+
+June 2027: Fellowship begins 
+
+Q3 2027 (July-September)  
+Milestones  
+- Kick-off (July)  
+- Submit workshop proposal at ACM ISS'27 (end July)  
+- Obtain ethics certification for participatory design and evaluation  
+- Create modules  
+  - Physical: replicate low-cost sensor/actuator modules  
+  - Biosignal: source open-hardware kits  
+- Release batch 1  
+
+Q4 2027 (October-December)  
+
+Milestones  
+- MozFest (end October)  
+- Incubate 1  
+  - in CPSC 599/601 (Creative Computing): improve modules  
+  - in CPSC 481 (HCI): design interactive AI tutorials  
+- Host   
+  - community science event at Beakerhead Festival in Calgary (early November)   
+  - workshop at ACM ISS'27 in Banff (mid November)  
+Deliverables  
+- Release batch 2 
+
+Q1 2028 (January-March)  
+Milestones  
+- Incubate 2  
+  - in CPSC 482 (Information Visualization): data-driven explorable explanations  
+- Draft research publication  
+Deliverables  
+- Release batch 3   
+
+Q2 2028 (April-June)  
+Milestones  
+- Consolidate  
+  - modules  
+  - tutorials  
+- Submit research publication  
+Deliverables  
+- Release batch 4 
+
+## Briefly describe the public benefit of this project and who will benefit from this work beyond the users of your project.  
+
+**150** **words total** 
+
+From the grant eligibility guidelines, our project primarily and directly:
+
+- Educates the public: builders in the making re-own their future timeline, while sustaining their career prospects
+- Advances scientific research: educators gain knowledge via participatory design and evaluation on how to better teach biosignal + physical AI
+
+We hope that this project will create a ripple wave in the minds of new learners so that they will address other aspects:
+
+- Protecting human rights secured by law
+- Protecting the environment
+- Combating prejudice and discrimination
+- Promoting the arts
+- Providing direct relief to underserved communities
+
+## How do you plan to work in the open?  
+
+- [x] Open sourcing code or other assets
+- [x] Publishing educational materials
+- [x] Publishing research papers
+- [ ] Openly sharing datasets
+- [x] Public workshops or presentations
+- [ ] Another public-facing resource
+- [ ] None of the above Select all that apply.
+
+# SECTION 4: PROFESSIONAL BACKGROUND
+
+## Most Relevant Professional Experience   
+
+Highlight 2-3 examples of your work that best demonstrate you're ready for this Fellowship. Focus on projects where you had significant impact or leadership responsibility.  
+
+150 words total 
+
+The following examples highlight my leadership experience in both interactive course materials creation and workshop organization. I have collaborated with Disney Research to create tutorials with their StereoHaptics module presented as lab at ACM SIGGRAPH 2016 and as web-based tutorial which I led at the Web Audio Conference (WAC) 2016, a series sponsored by Mozilla in 2025. I co-organized a special session on creative coding at the Graphics Interface conference in 2026, to exchange best practices for course design with computer scientists and artists in North America. I factored this in the design of a new course on Creative Computing in Fall 2026 that helps students understand that multimodal computing can support accessibility. I have been crafting recent presentation materials with the most promising recent engine for explorable explanations (Quarto).
+
+## Technical Expertise
+
+**What technical skills and experiences do you have that best equip you to carry out your proposed Fellowship project?  
+
+100 words total 
+
+I have industry experience (with Ansys now part of Synopsys, in collaboration with Kitware, in 2023-2025, then with Compliance Robotics and the SOFA consortium in 2026) deploying CI/CD DevOps infrastructures for building, testing, documenting and releasing complex web-based software artifacts (Emscripten/WebAssembly) for computational fluid dynamics then soft robotics simulations.
+
+I have industry experience (with Haply, as postdoctoral fellow with McGill University in 2019-2021) creating drivers and demo applications for real-time force-feedback robotic/haptic devices. Haply have been earning awards in a row at CES, starting with Best of Innovation in 2025, building upon our collaboration.
+
+## Your Role in the Field 
+
+Imagine it’s the end of your Fellowship year. Who are you in your field now? What role do you play, who turns to you, and what has changed because of your work?  
+
+**150** **words** **total** 
+
+At the end of the Fellowship, I would have had contributed to merge multidisplinary fields that I explored at different steps of my career: biosignals in the very beginning, physical AI right now. I hope that new builders in the making and other educators will turn to our team to collaborate and build upon our work. What I hope will have changed is that we can repurpose and flip the technologies that we use to train machines to understand us and our world, to also augment how humans interact with AI via physical and biosignal interaction.
+
+## What's Next?  
+
+What’s the next door for this work after the Fellowship? A company, a cooperative, a public institution, a standard, an accelerator, a larger funder? Who would need to say yes?  
+
+**150** **words** **total** 
+
+My mission is to support the highly qualified personnel that I contribute to train so that they can sustain their career prospects. An ideal outcome would be that they create (non-profit) companies that keep on democratizing the technologies that we will have incubated throughout this Fellowship, while we partner with them to keep on exploring and transferring new ideas. For instance, gustatory and olfactory signals are even more underexplored, both for machine intelligence and human-computer interaction.
+
+# SECTION 5: MISSION ALIGNMENT AND MOTIVATION
+
+## Fellowship Motivation   
+
+*What are the three things that you hope to get out of the Fellowship?*
+
+Select up to three. 
+
+- [x] Funding to focus on my work
+- [x] Connections to future funders and investors 
+- [ ] Technical support or expert advice
+- [ ] Coaching and leadership development
+- [ ] Peer learning with a cohort
+- [ ] Access to Mozilla's network of partners and collaborators
+- [x] Visibility and platforms to share my work (e.g., media, speaking, MozFest)
+- [ ] Help with strategy, sustainability, or a path to scale
+- [ ] Policy and advocacy connections
+- [ ] Other (please specify)
+
+## External Support
+
+*Which other programs have you applied to or received* *funding from* *for this work?*  
+
+This application is the first in the series directly related to this work proposal. My startup funds obtained from UCalgary as I was hired in May 2025 are set to expire in May 2027, and I have budgeted them to cover down to that deadline in priority highly-qualified personnel whom I am collaborating with, then our equipment and travel for professional development. I have applied to federal Canadian funds (NSERC Discovery Grant) with notifications due April 2027 on a subset of this proposal ("physical" without "biosignal" or "AI") and awarding a lower magnitude than this opportunity.
+
+# SECTION 6: ADDITIONAL INFORMATION
+
+## How did you hear about the Fellowships program at Mozilla Foundation?  
+
+- [ ] Bluesky
+- [ ] Instagram
+- [ ] LinkedIn
+- [ ] Word of Mouth
+- [ ] Mozilla Foundation Staff Member
+- [ ] Mozilla Festival
+- [ ] ChatGPT or Claude
+- [ ] Email
+- [ ] Gemini and/or Google Search
+- [ ] The Code
+- [ ] Web Search
+- [ ] Website
+- [x] Other
+
+If *Other*: please specify.  
+
+**50** **words total** 
+
+I have been an avid user of Mozilla products for two decades. 
+
+## If there was a specific person, organization, and/or network that referred you, please let us know their name here.  
+
+**50 characters left.**
+
+*This is optional and lets us know how people are hearing about our opportunities. Referrals are not part of our application review criteria.*
+
+## Social media handles  
+
+Please share your social media handles you'd like us to know about.
+
+## Is there anything else related to your profile or application that you'd like to share?  
+
+My first community contact with both science and biosignals was as a student during project "Audiovisual Content Generation Controlled by Physiological Signals for Clinical and Artistic Applications" at the eNTERFACE'07 Summer School on Multimodal Interfaces. 
+
+While I am cognizant from the FAQ that the Mozilla Fellowship is designed to recognize and award an individual, my past and current achievements would not have been possible without a team. I am a public servant who is privileged to receive a steady income despite the uncertainty of the tenure-track. I am looking to assign most of the funding to support our team of new builders in the making: Isaac Ng (MSc student), Utku Cerit (MSc student, co-supervised with my colleague Pr. Dr. Sneha Jain who specializes in biosignals for well-being in the built environment). Our team has been instrumental in creating this application. We’d like also to invest part of the award to reward the many learners whom we may incubate the design of our course materials with.  
+
+I stumbled upon this opportunity the week-end before the LOI deadline, while I was reading Co-Intelligence by Etham Mollick, and had a hunch to get updates from Mozilla. Our team first met to ideate and sketch the day of the LOI deadline. We are fast to iterate and ready to work to effectively ship what we propose.  
+
+I am just one voice carrying our vision. I am committed to sustaining the proposed efforts even in the background, should you prefer to invite Pr. Dr. Sneha Jain to become the lead of the next steps of this Mozilla Fellowship, to honor people who are still today less represented in STEAM fields.
+
+## AI and Translation Disclosure
+
+We recognize that applicants may use tools such as AI to help brainstorm ideas, clarify language, or assist with translation. These tools can support the application process, especially for non-native English speakers or those seeking to improve clarity.
+
+However, all submitted content must ultimately reflect your own original work, ideas, and voice. The use of AI or translation tools should be limited to supportive functions, not to generate full responses or replace your personal input. Applications that appear to be heavily or entirely AI-generated, or that do not demonstrate authentic engagement with the application questions, may be subject to further review.
+
+Were AI tools used to complete this application?  
+
+- [ ] Yes
+- [x] No
+
+If yes, how were AI tools used in completing this application  
+
+50 words total 
+
+# SECTION 7: ACKNOWLEDGEMENTS AND TERMS
+
+## Have you engaged with Mozilla Foundation, MozFest, or anyone across the pan-Mozilla community before?  
+
+- [x] Yes
+- [ ] No
+
+### Please specify how you were involved before.  
+
+I was the lead of team LivePose Portal who got selected to be part of the Top Ten Finalists for the Mozilla Responsible AI 2023 Challenge. I'd like to acknowledge the outstanding mentorship from Apryl Williams, Britney Crooks, and Sarah Vasquez. I forward their guidance on pitching and on communicating with the media still as of today to highly qualified personnel whom I contribute to train.
+
+Acknowledge our contacts. 
+
+## Privacy Agreement
+
+- [x] I'm okay with Mozilla Foundation handling my info as explained in this [Privacy Notice](https://www.mozilla.org/privacy/websites/).
+
+## Optional: Opt-In to Future Mozilla Foundation Emails
+
+- [x] Yes, I want to receive news and updates from Mozilla Foundation.
+
+## Language  
+
+Please select... 
+
+- [x] English 
+- [ ] Deutsch 
+- [ ] Español 
+- [ ] Français 
+- [ ] Polski 
+- [ ] Português
+
+
+<!-- ::: {.detail-standard}
 ### Standard Details (Level 2)
 This section appears when **Standard** or **Full Deep-Dive** is selected. It uses Quarto's fenced div syntax (`::: {.detail-standard}`) to wrap standard markdown elements, callouts, or code outputs.
 :::
 
 ::: {.detail-deep}
 ### Deep-Dive Technical Appendix (Level 3)
-This section is hidden by default and only renders when **Full Deep-Dive** is selected. 
+This section is hidden by default and only renders when **Full Deep-Dive** is selected.  -->
 
