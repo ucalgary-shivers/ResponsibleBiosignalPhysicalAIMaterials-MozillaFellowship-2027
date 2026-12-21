@@ -10,6 +10,7 @@ format:
     toc: true
 ---
 
+<!--
 ::: {#reader-controls .callout-note appearance="minimal" collapse="true" title="Reader Controls"}
 ```{ojs}
 //| echo: false
@@ -35,6 +36,7 @@ viewof detailLevel = Inputs.radio(
 )
 ```
 :::
+-->
 
 ```{ojs}
 //| echo: false
