@@ -109,11 +109,11 @@ viewof detailLevel = Inputs.radio(
 }
 </style>
 
-![[Uktu Cerit](https://ilab.ucalgary.ca/people/utku-cerit/)'s take on this vision. Suggested sketch inspiration: Bret Victor's [The communal science lab](https://dynamicland.org/2024/The_communal_science_lab.pdf) (2024).](images/sketches/2027-12-18-MozillaFellowship-Sketch-Utku.png)
+![[Uktu Cerit](https://ilab.ucalgary.ca/people/utku-cerit/)'s take on this vision. Suggested sketch inspiration: [The communal science lab](https://dynamicland.org/2024/The_communal_science_lab.pdf) by Bret Victor et al. (2024).](images/sketches/2027-12-18-MozillaFellowship-Sketch-Utku.png)
 
 :::: {.columns}
 ::: {.column width="53%"}
-![Students from [UCXR](https://uc-mixedreality.ca) learning biosignals with afforadble educational kits from [NeuroPawn](https://www.neuropawn.tech/).](images/3rdparty/UCXR/IllianaFarabi.jpg)
+![Students learning biosignals with affordable educational kits from [NeuroPawn](https://www.neuropawn.tech/) with student club [UCXR](https://uc-mixedreality.ca) whom we are advising.](images/3rdparty/UCXR/IllianaFarabi.jpg)
 :::
 ::: {.column width="47%"}
 ![Students learning soft robotics (Physical AI) with [Emio tutorials](https://compliance-robotics.com/compliance-lab/) from our partners at [Compliance Robotics](https://compliance-robotics.com).](images/3rdparty/ComplianceRobotics/students-utm-emio-3.jpg)
